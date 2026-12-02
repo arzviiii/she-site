@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="فروشگاه اینترنتی شی کازمتیکس (SHE COSMETICS)؛ مرجع تخصصی مراقبت از پوست، تست آنلاین نوع پوست و ساخت روتین شخصی.">
+    <meta property="og:title" content="شی کازمتیکس | مراقبت تخصصی پوست و زیبایی">
+    <meta property="og:description" content="پوستت را بشناس، عاشقش شو. تست نوع پوست، ساخت روتین و خرید محصولات مراقبت پوستی.">
+    <meta property="og:type" content="website">
+    <title>شی کازمتیکس | فروشگاه تخصصی مراقبت از پوست و زیبایی</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= هدر و منوی ناوبری ================= -->
+    <header class="site-header she-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#" class="brand-logo">
+                <span class="logo-main">شی کازمتیکس</span>
+                <span class="logo-sub">مراقبت تخصصی پوست و زیبایی</span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="منوی اصلی">
+                <ul>
+                    <li><a href="#categories">فروشگاه</a></li>
+                    <li><a href="#skin-quiz">آزمون تشخیص پوست</a></li>
+                    <li><a href="#routine-builder">ساخت روتین شخصی</a></li>
+                    <li><a href="#ingredients">کتابخانه ترکیبات</a></li>
+                    <li><a href="#journal">مجله زیبایی</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="search-toggle-btn" aria-label="جستجوی محصولات" aria-expanded="false" aria-controls="search-bar-panel">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </button>
+                <a href="#recommended" class="icon-btn" aria-label="محصولات پیشنهادی">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </a>
+                <button class="icon-btn cart-btn" id="cart-btn" aria-label="باز کردن سبد خرید" aria-expanded="false" aria-controls="cart-drawer">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    <span class="cart-badge" id="cart-count">۰</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="باز و بسته کردن منو" aria-expanded="false">☰</button>
+            </div>
+        </div>
+
+        <!-- نوار جستجوی زنده محصولات -->
+        <div class="search-panel" id="search-bar-panel" aria-hidden="true">
+            <div class="container search-panel-inner">
+                <input type="search" id="live-search-input" class="search-input" placeholder="نام محصول را جستجو کنید (مثلاً: سرم، آبرسان، فوم، نیاسینامید)..." aria-label="عبارت جستجو">
+                <button type="button" class="btn btn-sm btn-dark" id="close-search-btn">بستن</button>
+            </div>
+            <div class="container" id="search-status-text" role="status" aria-live="polite"></div>
+        </div>
+    </header>
+
+    <!-- ================= بخش هیرو ================= -->
+    <section class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1 class="hero-title">پوستت را بشناس.<br>عاشقش شو.</h1>
+                <p class="hero-desc">
+                    مراقبت هوشمند از پوست با شناخت دقیق آغاز می‌شود. نیازهای واقعی پوست خود را کشف کنید و روتینی بسازید که واقعاً اثرگذار است.
+                </p>
+                <a href="#skin-quiz" class="btn btn-lavender">
+                    <span>کشف نوع پوست شما</span>
+                    <span class="arrow" aria-hidden="true">←</span>
+                </a>
+
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <div class="feature-icon" aria-hidden="true">🔬</div>
+                        <span>فرمولاسیون علمی</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon" aria-hidden="true">🌿</div>
+                        <span>ترکیبات پاک و ایمن</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon" aria-hidden="true">✨</div>
+                        <span>نتایج قابل مشاهده</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon" aria-hidden="true">💜</div>
+                        <span>ساخته‌شده برای شما</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=900&q=85" alt="محصولات مراقبت پوست شی کازمتیکس" class="hero-model-img" width="900" height="520">
+                    <div class="hero-product-showcase glass-card">
+                        <div class="showcase-bottle">
+                            <span class="bottle-brand">SHE COSMETICS</span>
+                            <span class="bottle-name">سرم آبرسان و آرامش‌بخش</span>
+                        </div>
+                        <div class="showcase-bottle">
+                            <span class="bottle-brand">SHE COSMETICS</span>
+                            <span class="bottle-name">کرم ژل رطوبت‌رسان عمیق</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= بخش آزمون پوست و دغدغه پوستی ================= -->
+    <section class="section-block" id="skin-quiz">
+        <div class="container">
+            <div class="quiz-concern-grid">
+                <div class="quiz-box">
+                    <div class="quiz-text">
+                        <span class="section-eyebrow">تشخیص نوع پوست</span>
+                        <p>در آزمون کوتاه ما شرکت کنید و پروفایل مراقبتی اختصاصی پوست خود را دریافت نمایید.</p>
+                        <button type="button" class="btn btn-lavender btn-sm" id="open-quiz-modal">
+                            <span>شروع آزمون</span>
+                            <span aria-hidden="true">←</span>
+                        </button>
+                    </div>
+                    <div class="quiz-img">
+                        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=400&q=80" alt="تشخیص نوع پوست" loading="lazy" width="135" height="155">
+                    </div>
+                </div>
+
+                <div class="concern-box">
+                    <span class="section-eyebrow">خرید بر اساس نیاز و دغدغه پوستی</span>
+                    <div class="concerns-row">
+                        <a href="#recommended" class="concern-item">
+                            <div class="concern-circle" aria-hidden="true">🫧</div>
+                            <span>مستعد آکنه و جوش</span>
+                        </a>
+                        <a href="#recommended" class="concern-item">
+                            <div class="concern-circle" aria-hidden="true">💧</div>
+                            <span>خشکی و کم‌آبی</span>
+                        </a>
+                        <a href="#recommended" class="concern-item">
+                            <div class="concern-circle" aria-hidden="true">☀️</div>
+                            <span>کدری و لک پوستی</span>
+                        </a>
+                        <a href="#recommended" class="concern-item">
+                            <div class="concern-circle" aria-hidden="true">⏳</div>
+                            <span>چروک و خطوط ریز</span>
+                        </a>
+                        <a href="#recommended" class="concern-item">
+                            <div class="concern-circle" aria-hidden="true">🌸</div>
+                            <span>حساسیت و قرمزی</span>
+                        </a>
+                    </div>
+                    <a href="#categories" class="text-link">مشاهده همه مجموعه‌ها ←</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= کتابخانه ترکیبات مؤثر ================= -->
+    <section class="section-block" id="ingredients">
+        <div class="container">
+            <div class="section-header-row">
+                <div>
+                    <h2 class="section-title">کتابخانه ترکیبات مؤثر</h2>
+                    <p class="section-subtitle">ترکیبات علمی و اثبات‌شده برای داشتن پوستی سالم و درخشان را بشناسید.</p>
+                </div>
+                <a href="#recommended" class="text-link">مشاهده همه ترکیبات ←</a>
+            </div>
+
+            <div class="ingredients-grid">
+                <div class="ingredient-card">
+                    <div class="ingredient-img" role="img" aria-label="هیالورونیک اسید" style="background-image: url('https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=300&q=80');"></div>
+                    <h3>هیالورونیک اسید</h3>
+                    <p>آبرسانی عمیق و حجم‌دهی</p>
+                </div>
+                <div class="ingredient-card">
+                    <div class="ingredient-img" role="img" aria-label="نیاسینامید" style="background-image: url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=300&q=80');"></div>
+                    <h3>نیاسینامید</h3>
+                    <p>یکدست‌سازی رنگ و کوچک‌کننده منافذ</p>
+                </div>
+                <div class="ingredient-card">
+                    <div class="ingredient-img" role="img" aria-label="سرامیدها" style="background-image: url('https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=300&q=80');"></div>
+                    <h3>سرامیدها</h3>
+                    <p>تقویت سد دفاعی پوست</p>
+                </div>
+                <div class="ingredient-card">
+                    <div class="ingredient-img" role="img" aria-label="رتینول" style="background-image: url('https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=300&q=80');"></div>
+                    <h3>رتینول</h3>
+                    <p>بهبود بافت پوست و رفع خطوط ریز</p>
+                </div>
+                <div class="ingredient-card">
+                    <div class="ingredient-img" role="img" aria-label="سنتلا آسیاتیکا" style="background-image: url('https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=300&q=80');"></div>
+                    <h3>سنتلا آسیاتیکا</h3>
+                    <p>تسکین‌دهنده و ترمیم‌کننده</p>
+                </div>
+                <div class="ingredient-card">
+                    <div class="ingredient-img" role="img" aria-label="پپتیدها" style="background-image: url('https://images.unsplash.com/photo-1570194065650-d99fb4b38b15?auto=format&fit=crop&w=300&q=80');"></div>
+                    <h3>پپتیدها</h3>
+                    <p>سفت‌کننده و حامی کلاژن‌سازی</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= دسته‌بندی محصولات ================= -->
+    <section class="section-block" id="categories">
+        <div class="container">
+            <h2 class="section-title">خرید بر اساس دسته‌بندی</h2>
+
+            <div class="categories-grid">
+                <a href="#recommended" class="category-card">
+                    <div class="cat-img-box">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80" alt="سرم‌های پوستی" loading="lazy" width="200" height="175">
+                    </div>
+                    <h3>سرم‌ها</h3>
+                    <p>درمان هدفمند و تخصصی</p>
+                </a>
+                <a href="#recommended" class="category-card">
+                    <div class="cat-img-box">
+                        <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=400&q=80" alt="مرطوب‌کننده‌ها" loading="lazy" width="200" height="175">
+                    </div>
+                    <h3>مرطوب‌کننده‌ها</h3>
+                    <p>آبرسانی و محافظت روزانه</p>
+                </a>
+                <a href="#recommended" class="category-card">
+                    <div class="cat-img-box">
+                        <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=400&q=80" alt="ماسک‌های صورت" loading="lazy" width="200" height="175">
+                    </div>
+                    <h3>ماسک‌ها</h3>
+                    <p>پاکسازی عمیق و درخشندگی</p>
+                </a>
+                <a href="#recommended" class="category-card">
+                    <div class="cat-img-box">
+                        <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=400&q=80" alt="درمان‌های تخصصی" loading="lazy" width="200" height="175">
+                    </div>
+                    <h3>درمان‌های تخصصی</h3>
+                    <p>مراقبت متمرکز و احیاکننده</p>
+                </a>
+                <a href="#recommended" class="category-card">
+                    <div class="cat-img-box">
+                        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=400&q=80" alt="شوینده‌ها" loading="lazy" width="200" height="175">
+                    </div>
+                    <h3>شوینده‌ها</h3>
+                    <p>پاکسازی ملایم و تنظیم چربی</p>
+                </a>
+                <a href="#recommended" class="category-card">
+                    <div class="cat-img-box">
+                        <img src="https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=400&q=80" alt="ضدآفتاب‌ها" loading="lazy" width="200" height="175">
+                    </div>
+                    <h3>ضدآفتاب‌ها</h3>
+                    <p>محافظت کامل و پیشگیری</p>
+                </a>
+            </div>
+
+            <div class="center-action">
+                <a href="#recommended" class="text-link">مشاهده تمام محصولات فروشگاه ←</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ساخت روتین شخصی ================= -->
+    <section class="section-block" id="routine-builder">
+        <div class="container">
+            <div class="routine-banner">
+                <div class="routine-info">
+                    <h2>روتین شخصی خود را بسازید</h2>
+                    <p>تنها در چند قدم ساده، یک برنامه مراقبت پوستی متناسب با نیازهای خود طراحی کنید.</p>
+                    <ul class="routine-checklist">
+                        <li>✓ انتخاب اهداف و دغدغه‌های پوستی</li>
+                        <li>✓ انتخاب محصولات هماهنگ با هم</li>
+                        <li>✓ دریافت برنامه مصرف صبح و شب</li>
+                    </ul>
+                    <button type="button" class="btn btn-dark" id="calculate-routine-btn">
+                        <span>افزودن پکیج کامل به سبد</span>
+                        <span aria-hidden="true">←</span>
+                    </button>
+                </div>
+
+                <div class="routine-steps">
+                    <div class="step-card">
+                        <span class="step-label">۱. پاکسازی</span>
+                        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=300&q=80" alt="فوم شستشوی ملایم" loading="lazy" width="180" height="130">
+                        <span class="step-prod">فوم شستشوی ملایم</span>
+                    </div>
+                    <div class="step-plus" aria-hidden="true">+</div>
+                    <div class="step-card">
+                        <span class="step-label">۲. درمان</span>
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=300&q=80" alt="سرم هیالورونیک" loading="lazy" width="180" height="130">
+                        <span class="step-prod">سرم هیالورونیک</span>
+                    </div>
+                    <div class="step-plus" aria-hidden="true">+</div>
+                    <div class="step-card">
+                        <span class="step-label">۳. آبرسانی</span>
+                        <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=300&q=80" alt="کرم ژل مرطوب‌کننده" loading="lazy" width="180" height="130">
+                        <span class="step-prod">کرم ژل مرطوب‌کننده</span>
+                    </div>
+                    <div class="step-plus" aria-hidden="true">+</div>
+                    <div class="step-card">
+                        <span class="step-label">۴. محافظت</span>
+                        <img src="https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=300&q=80" alt="ضدآفتاب بی‌رنگ SPF50" loading="lazy" width="180" height="130">
+                        <span class="step-prod">ضدآفتاب بی‌رنگ SPF50</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= نظرات و راهنمای تخصصی ================= -->
+    <section class="section-block" id="journal">
+        <div class="container">
+            <div class="social-proof-grid">
+                <div class="proof-card review-card">
+                    <div class="review-content">
+                        <span class="section-eyebrow">افراد واقعی، نتایج واقعی</span>
+                        <div class="rating-row">
+                            <span class="stars" aria-label="۴.۸ از ۵ ستاره">★★★★★</span>
+                            <strong>۴.۸ از ۵</strong>
+                        </div>
+                        <span class="review-count">بر اساس ۲,۹۵۶ دیدگاه ثبت‌شده</span>
+                        <blockquote>
+                            «پوست من هیچ‌وقت تا این حد شفاف و شاداب نبوده است. پیشنهاد روتین سایت دقیقاً همان چیزی بود که نیاز داشتم.»
+                        </blockquote>
+                        <cite>— سارا محمدی، خریدار تاییدشده</cite>
+                    </div>
+                    <div class="review-photo">
+                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=400&q=80" alt="رضایت مشتری شی کازمتیکس" loading="lazy" width="135" height="185">
+                    </div>
+                </div>
+
+                <div class="proof-card expert-card">
+                    <div class="expert-text">
+                        <span class="section-eyebrow">توصیه متخصصان پوست</span>
+                        <p>راهنمایی‌های علمی از متخصصان درماتولوژی و فرمولاتورهای آرایشی و بهداشتی.</p>
+                        <a href="#recommended" class="text-link">مطالعه مجله تخصصی ←</a>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1528740561666-dc2479dc08ab?auto=format&fit=crop&w=400&q=80" alt="فرمولاسیون و ترکیبات گیاهی" class="expert-img" loading="lazy" width="260" height="115">
+                </div>
+
+                <div class="proof-card guides-card">
+                    <div class="guides-text">
+                        <span class="section-eyebrow">راهنمای درمان مشکلات پوستی</span>
+                        <p>دستورالعمل‌های گام‌به‌گام برای رفع دغدغه‌های رایج پوستی:</p>
+                        <ul class="guide-list">
+                            <li>✓ راهنمای کنترل آکنه و جوش</li>
+                            <li>✓ بازسازی رطوبت از دست رفته</li>
+                            <li>✓ اصول پیشگیری از پیری پوست</li>
+                            <li>✓ ترمیم سد دفاعی آسیب‌دیده</li>
+                        </ul>
+                        <a href="#skin-quiz" class="text-link">مشاهده همه راهنماها ←</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= محصولات پیشنهادی (فقط برای شما) ================= -->
+    <section class="section-block" id="recommended">
+        <div class="container">
+            <div class="recommended-wrapper">
+                <div class="rec-intro">
+                    <h2>فقط برای شما</h2>
+                    <p>محصولاتی که بر اساس پروفایل و نیازهای پوستی شما دست‌چین شده‌اند.</p>
+                </div>
+
+                <div class="products-carousel" id="products-list">
+                    <article class="product-card" data-title="سرم آبرسان عمیق هیدرا کالم آبرسان پوست خشک" data-stock="true">
+                        <div class="prod-thumb">
+                            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=350&q=80" alt="سرم آبرسان عمیق هیدرا کالم" loading="lazy" width="220" height="145">
+                        </div>
+                        <div class="prod-meta">
+                            <h3>سرم آبرسان عمیق هیدرا کالم</h3>
+                            <span class="prod-price">۶۸۰,۰۰۰ تومان</span>
+                            <button type="button" class="add-to-cart-btn" data-id="hydra-calm" data-name="سرم آبرسان عمیق هیدرا کالم" data-price="680000">افزودن به سبد خرید</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-title="کرم ژل رطوبت رسان ۲۴ ساعته مرطوب کننده آبرسان" data-stock="true">
+                        <div class="prod-thumb">
+                            <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=350&q=80" alt="کرم ژل رطوبت‌رسان ۲۴ ساعته" loading="lazy" width="220" height="145">
+                        </div>
+                        <div class="prod-meta">
+                            <h3>کرم ژل رطوبت‌رسان ۲۴ ساعته</h3>
+                            <span class="prod-price">۷۴۰,۰۰۰ تومان</span>
+                            <button type="button" class="add-to-cart-btn" data-id="moisture-gel" data-name="کرم ژل رطوبت‌رسان ۲۴ ساعته" data-price="740000">افزودن به سبد خرید</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-title="سرم کنترل چربی و منافذ باز نیاسینامید جوش" data-stock="true">
+                        <div class="prod-thumb">
+                            <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=350&q=80" alt="سرم کنترل چربی و منافذ باز" loading="lazy" width="220" height="145">
+                        </div>
+                        <div class="prod-meta">
+                            <h3>سرم کنترل چربی و منافذ باز</h3>
+                            <span class="prod-price">۶۲۰,۰۰۰ تومان</span>
+                            <button type="button" class="add-to-cart-btn" data-id="niacinamide-serum" data-name="سرم کنترل چربی و منافذ باز" data-price="620000">افزودن به سبد خرید</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-title="فوم شستشوی ملایم پوست حساس شوینده" data-stock="false">
+                        <div class="prod-thumb">
+                            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=350&q=80" alt="فوم شستشوی ملایم پوست حساس" loading="lazy" width="220" height="145">
+                        </div>
+                        <div class="prod-meta">
+                            <h3>فوم شستشوی ملایم پوست حساس</h3>
+                            <span class="prod-price">۴۵۰,۰۰۰ تومان</span>
+                            <button type="button" class="add-to-cart-btn out-of-stock" disabled data-id="gentle-foam" data-name="فوم شستشوی ملایم پوست حساس" data-price="450000">ناموجود در انبار</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= فوتر ================= -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <div class="logo-main">شی کازمتیکس</div>
+                <p class="footer-desc">مرجع تخصصی محصولات مراقبت از پوست، آرایشی و بهداشتی با تضمین اصالت کالا و مشاوره علمی.</p>
+            </div>
+            <div>
+                <h4>دسترسی سریع</h4>
+                <ul>
+                    <li><a href="#categories">دسته‌بندی محصولات</a></li>
+                    <li><a href="#skin-quiz">تست آنلاین نوع پوست</a></li>
+                    <li><a href="#routine-builder">ساخت روتین روزانه</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>خدمات مشتریان</h4>
+                <ul>
+                    <li><a href="#recommended">پیگیری سفارشات</a></li>
+                    <li><a href="#journal">ضمانت اصالت و بازگشت کالا</a></li>
+                    <li><a href="#skin-quiz">مشاوره رایگان با متخصص</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© ۱۴۰۵ تمامی حقوق برای فروشگاه اینترنتی <strong>شی کازمتیکس (SHE COSMETICS)</strong> محفوظ است.</p>
+        </div>
+    </footer>
+
+    <!-- ================= مودال آزمون تشخیص نوع پوست ================= -->
+    <div class="modal-backdrop" id="quiz-modal" role="dialog" aria-modal="true" aria-labelledby="quiz-modal-title" aria-hidden="true">
+        <div class="modal-box">
+            <button type="button" class="modal-close" id="close-quiz-modal" aria-label="بستن پنجره آزمون">✕</button>
+            <h3 id="quiz-modal-title">آزمون سریع تشخیص نوع پوست</h3>
+            <p>پوست شما معمولاً بعد از شستشو چه حسی دارد؟</p>
+            <div class="quiz-options">
+                <button type="button" class="quiz-opt-btn" data-result="پوست خشک و دهیدراته: سرم هیالورونیک اسید و کرم ژل آبرسان برای شما ایده‌آل است.">احساس کشیدگی و خشکی دارد</button>
+                <button type="button" class="quiz-opt-btn" data-result="پوست چرب و مستعد جوش: فوم شستشوی ملایم و سرم نیاسینامید را به شما پیشنهاد می‌کنیم.">براق می‌شود و چربی ترشح می‌کند</button>
+                <button type="button" class="quiz-opt-btn" data-result="پوست مختلط: ترکیب شوینده ملایم و آبرسان فاقد چربی بهترین انتخاب است.">در ناحیه T چرب و در گونه‌ها خشک است</button>
+                <button type="button" class="quiz-opt-btn" data-result="پوست حساس: محصولات حاوی عصاره سنتلا آسیاتیکا برای تسکین پوست شما عالی است.">سریع قرمز می‌شود و حساسیت نشان می‌دهد</button>
+            </div>
+            <div class="quiz-result-box" id="quiz-result-box" role="status" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <!-- ================= کشوی سبد خرید ================= -->
+    <aside class="cart-drawer" id="cart-drawer" aria-label="سبد خرید" aria-hidden="true">
+        <div class="cart-header">
+            <h3>سبد خرید شما</h3>
+            <button type="button" id="close-cart" aria-label="بستن سبد خرید">✕</button>
+        </div>
+        <div class="cart-items" id="cart-items-container"></div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>جمع کل:</span>
+                <strong id="cart-total-price">۰ تومان</strong>
+            </div>
+            <button type="button" class="btn btn-dark full-width" id="checkout-btn">تکمیل سفارش و پرداخت</button>
+        </div>
+    </aside>
+
+    <div class="toast-msg" id="toast-msg" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
